@@ -21,3 +21,4 @@ Save it with File, Save.
 
 The result contains a short report and then all the errors sorted with the line number where they were found.
 
+The last search is simply "Error". This usually gives you all remaining (unknown) errors.
